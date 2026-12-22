@@ -1,0 +1,10 @@
+/target
+/target-keyhole
+**/*.wasm
+test_snapshots/
+node_modules/
+.env
+.env.*
+!.env.example
+*.key
+*.secret
